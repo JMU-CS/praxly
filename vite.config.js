@@ -29,9 +29,9 @@ export default defineConfig({
     outDir: "dist",
     rollupOptions: {
       input: {
-        main: resolve(__dirname, 'index.html'),
-        embed: resolve(__dirname, 'embed.html'),
-        mainPage: resolve(__dirname, 'main.html')
+        main: resolve(import.meta.dirname, 'index.html'),
+        embed: resolve(import.meta.dirname, 'embed.html'),
+        mainPage: resolve(import.meta.dirname, 'main.html')
       }
     },
   },
